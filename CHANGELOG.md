@@ -1,3 +1,7 @@
+# 1.5.1
+
+- `card_kit.py` 支持加载彩色 Emoji 位图字体（`NotoColorEmoji.ttf`、`Apple Color Emoji.ttc`、`seguiemj.ttf`）并按行高做 RGBA 贴图排版，过滤 `.notdef` 缺字占位字形。
+
 # 1.5.0
 
 - 卡片与 `astrbot_plugin_asoul` 的 B 站卡片统一：白底、顶部粉色细线、右上角淡粉光晕；日程和查询卡片的头部是小标签、大标题和说明行；去掉 LenBot 图标；输出宽度改为 1200 像素，圆角外透明。
